@@ -1175,6 +1175,11 @@
 			"url": "https://www.accessify.com/"
 		},
 		{
+			"title": "Accessibility Evidence Checklist",
+			"description": "Free checklist for recording accessibility checks, findings, fixes and retests for online stores.",
+			"url": "https://accessibility-evidence.netlify.app/"
+		},
+		{
 			"title": "Accessibility stats experiment",
 			"description": "Find accessibility stats by github repository.",
 			"additional": "Sarah Higley",
